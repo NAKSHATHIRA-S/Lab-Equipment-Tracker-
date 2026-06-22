@@ -9,7 +9,7 @@ A modern, full-stack web application designed to efficiently track, manage, and 
 The application is built entirely using a lightweight full-stack JavaScript architecture:
 
 *   **Frontend:** React.js, HTML5, CSS3, JavaScript (ES6+)
-*   **Backend:** Node.js, Express.js
+*   **Backend:** Node.js
 *   **Database:** MongoDB
 
 ---
